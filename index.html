@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <h1>💰 Expense Tracker</h1>
+
+      <!-- Summary -->
+      <div class="cards">
+        <div class="card income">
+          <h3>Income</h3>
+          <p id="income">₹0</p>
+        </div>
+        <div class="card expense">
+          <h3>Expense</h3>
+          <p id="expense">₹0</p>
+        </div>
+        <div class="card balance">
+          <h3>Balance</h3>
+          <p id="balance">₹0</p>
+        </div>
+      </div>
+
+      <!-- Add Income -->
+      <div class="section">
+        <h2>Add Income</h2>
+        <form id="income-form">
+          <input
+            type="number"
+            id="income-amount"
+            placeholder="Enter income amount"
+            required
+          />
+          <button>Add Income</button>
+        </form>
+      </div>
+
+      <!-- Add Expense -->
+      <div class="section">
+        <h2>Add Expense</h2>
+        <form id="expense-form">
+          <input type="text" id="title" placeholder="Expense title" required />
+          <input type="number" id="amount" placeholder="Amount" required />
+
+          <select id="category">
+            <option>Food</option>
+            <option>Travel</option>
+            <option>Shopping</option>
+            <option>Bills</option>
+            <option>Other</option>
+          </select>
+
+          <button>Add Expense</button>
+        </form>
+      </div>
+
+      <!-- Filter -->
+      <select id="filter">
+        <option value="All">All Categories</option>
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Shopping</option>
+        <option>Bills</option>
+        <option>Other</option>
+      </select>
+
+      <!-- Expense List -->
+      <ul id="list"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
